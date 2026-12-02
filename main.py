@@ -31,7 +31,8 @@ time, never the wall clock):
 
 Determinism: no randomness, no wall clock, no environment reads, no network,
 no files outside this repository. The same bars always produce the same
-orders. Standard library only, plus the kit's own bot shim vendored under
+orders. The bot answers each hello and batch message with exactly one reply.
+Standard library only, plus the kit's own bot shim vendored under
 vendor/ (byte-for-byte copy of the kit SDK file).
 
 State is measured, never assumed: every position a decision relies on (the
